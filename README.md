@@ -1,5 +1,9 @@
 # Tiny checkers engine
 
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/targazhao/tiny-checkers-v17/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/targazhao/tiny-checkers-v17/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 8x8 English draughts engine for the make.fun bounty
 "The strongest checkers engine in 4 KB of Python".
 
